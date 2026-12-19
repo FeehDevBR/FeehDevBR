@@ -49,11 +49,12 @@
 
 | Projeto | Descrição |
 | --- | --- |
-| 🧮 [Calculadora em Python](https://github.com/FeehDevBR/calculadora-python) | Calculadora desenvolvida em Python. |
-| 🎯 [Jogo da Adivinhação](https://github.com/FeehDevBR/jogo-adivinhacao-python) | Jogo interativo de adivinhação em Python. |
-| 🌡️ [Conversor de Temperatura](https://github.com/FeehDevBR/conversor-temperatura) | Conversor prático de temperaturas. |
-| ⚖️ [Cálculo de IMC](https://github.com/FeehDevBR/calculo-imc-python) | Cálculo do Índice de Massa Corporal em Python. |
-| 🎓 [Cadastro de Alunos](https://github.com/FeehDevBR/cadastro-alunos-python) | Sistema de cadastro de alunos em Python. |
+| 🤖 [Automação ETL de Relatórios](https://github.com/FeehDevBR/automacao-etl-relatorios-python) | Automação de ETL e relatórios com Python. |
+| 📡 [Monitor de Serviços](https://github.com/FeehDevBR/automacao-monitor-servicos-python) | Monitoramento automatizado de serviços com Python. |
+| 🗂️ [Organizador de Arquivos](https://github.com/FeehDevBR/automacao-organizador-ficheiros-python) | Automação para organizar arquivos com Python. |
+| ✅ [Lista de Tarefas](https://github.com/FeehDevBR/python-lista-de-tarefas) | Aplicação de lista de tarefas em Python. |
+| 🧮 [Calculadora Simples](https://github.com/FeehDevBR/python-calculadora-simples) | Calculadora simples desenvolvida em Python. |
+| 👋 [Olá, Mundo!](https://github.com/FeehDevBR/python-ola-mundo) | Primeiro projeto em Python. |
 
 ## 📊 GitHub em números
 
